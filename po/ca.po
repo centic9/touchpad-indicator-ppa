@@ -1,0 +1,366 @@
+# Catalan translation for touchpad-indicator
+# Copyright (c) 2011 Rosetta Contributors and Canonical Ltd 2011
+# This file is distributed under the same license as the touchpad-indicator package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2011.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: touchpad-indicator 2.0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-06-15 12:48+0200\n"
+"PO-Revision-Date: 2011-10-29 17:53+0000\n"
+"Last-Translator: jrierab <Unknown>\n"
+"Language-Team: Catalan <ca@li.org>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Launchpad (build 17196)\n"
+"X-Launchpad-Export-Date: 2014-09-18 20:01+0000\n"
+
+#: src/preferences_dialog.py:112 src/touchpadindicator.py:526
+msgid "Preferences"
+msgstr "Preferències"
+
+#: src/preferences_dialog.py:136
+msgid "Shortcut"
+msgstr "Drecera"
+
+#: src/preferences_dialog.py:148
+msgid "Shortcut enabled"
+msgstr ""
+
+#: src/preferences_dialog.py:173
+msgid "Actions"
+msgstr ""
+
+#: src/preferences_dialog.py:185
+msgid "Disable touchpad when mouse plugged"
+msgstr "Desactivar el touchpad quan el ratolí està connectat"
+
+#: src/preferences_dialog.py:191
+msgid "I declare that there are no mice plugged in"
+msgstr ""
+
+#: src/preferences_dialog.py:192
+msgid ""
+"If Touchpad Indicator is not re-enabling the touchpad when you unplug your "
+"mouse, it might help to unplug all mice and click on this"
+msgstr ""
+
+#: src/preferences_dialog.py:199
+#, fuzzy
+msgid "On Touchpad Indicator starts:"
+msgstr "Activa el touchpad a l'iniciar"
+
+#: src/preferences_dialog.py:205 src/preferences_dialog.py:222
+msgid "None"
+msgstr ""
+
+#: src/preferences_dialog.py:209 src/preferences_dialog.py:226
+#, fuzzy
+msgid "Enable touchpad"
+msgstr "Activa el touchpad"
+
+#: src/preferences_dialog.py:213 src/preferences_dialog.py:230
+#, fuzzy
+msgid "Disable touchpad"
+msgstr "Desactiva el touchpad"
+
+#: src/preferences_dialog.py:216
+#, fuzzy
+msgid "On Touchpad Indicator ends:"
+msgstr "Touchpad activat"
+
+#: src/preferences_dialog.py:234
+msgid "Disable touchpad on typing"
+msgstr ""
+
+#: src/preferences_dialog.py:238
+msgid ""
+"Milliseconds to wait after the last key\n"
+"press before enabling the touchpad"
+msgstr ""
+
+#: src/preferences_dialog.py:249
+msgid "General options"
+msgstr ""
+
+#: src/preferences_dialog.py:261
+msgid "Autostart"
+msgstr "Inici automàtic"
+
+#: src/preferences_dialog.py:269
+msgid "Start hidden"
+msgstr "Arrenca amagat"
+
+#: src/preferences_dialog.py:273
+msgid "Show notifications"
+msgstr "Mostra les notificacions"
+
+#: src/preferences_dialog.py:279
+msgid "Touchpad configuration"
+msgstr ""
+
+#: src/preferences_dialog.py:291
+msgid "Natural scrolling?"
+msgstr ""
+
+#: src/preferences_dialog.py:305 src/preferences_dialog.py:479
+#: src/preferences_dialog.py:514
+#, fuzzy
+msgid "Touchpad speed?"
+msgstr "Touchpad desactivat"
+
+#: src/preferences_dialog.py:313 src/preferences_dialog.py:489
+msgid "Two finger scolling?"
+msgstr ""
+
+#: src/preferences_dialog.py:321 src/preferences_dialog.py:500
+msgid "Edge scolling?"
+msgstr ""
+
+#: src/preferences_dialog.py:329
+msgid "Circular scolling?"
+msgstr ""
+
+#: src/preferences_dialog.py:340
+msgid "Simulation"
+msgstr ""
+
+#: src/preferences_dialog.py:344
+msgid "Right top corner"
+msgstr ""
+
+#: src/preferences_dialog.py:349 src/preferences_dialog.py:366
+#: src/preferences_dialog.py:383 src/preferences_dialog.py:400
+#: src/preferences_dialog.py:417 src/preferences_dialog.py:435
+#: src/preferences_dialog.py:453
+#, fuzzy
+msgid "Disable"
+msgstr "Desactiva el touchpad"
+
+#: src/preferences_dialog.py:350 src/preferences_dialog.py:367
+#: src/preferences_dialog.py:384 src/preferences_dialog.py:401
+#: src/preferences_dialog.py:418 src/preferences_dialog.py:436
+#: src/preferences_dialog.py:454
+msgid "Left button"
+msgstr ""
+
+#: src/preferences_dialog.py:351 src/preferences_dialog.py:368
+#: src/preferences_dialog.py:385 src/preferences_dialog.py:402
+#: src/preferences_dialog.py:419 src/preferences_dialog.py:437
+#: src/preferences_dialog.py:455
+msgid "Middle button"
+msgstr ""
+
+#: src/preferences_dialog.py:352 src/preferences_dialog.py:369
+#: src/preferences_dialog.py:386 src/preferences_dialog.py:403
+#: src/preferences_dialog.py:420 src/preferences_dialog.py:438
+#: src/preferences_dialog.py:456
+msgid "Right button"
+msgstr ""
+
+#: src/preferences_dialog.py:361
+msgid "Right bottom corner"
+msgstr ""
+
+#: src/preferences_dialog.py:378
+msgid "Left top corner"
+msgstr ""
+
+#: src/preferences_dialog.py:395
+msgid "Left bottom corner"
+msgstr ""
+
+#: src/preferences_dialog.py:412
+msgid "One finger tap"
+msgstr ""
+
+#: src/preferences_dialog.py:430
+msgid "Two finger tap"
+msgstr ""
+
+#: src/preferences_dialog.py:448
+msgid "Three finger tap"
+msgstr ""
+
+#: src/preferences_dialog.py:466
+msgid "Driver: Synaptics"
+msgstr ""
+
+#: src/preferences_dialog.py:471
+msgid "Tapping?"
+msgstr ""
+
+#: src/preferences_dialog.py:510
+msgid "Driver: Libinput"
+msgstr ""
+
+#: src/preferences_dialog.py:523
+msgid "Driver: Evdev"
+msgstr ""
+
+#: src/preferences_dialog.py:528
+msgid "Theme"
+msgstr ""
+
+#: src/preferences_dialog.py:540
+msgid "Select theme"
+msgstr ""
+
+#: src/preferences_dialog.py:656
+msgid "This shortcut <Control> + <Alt> +"
+msgstr ""
+
+#: src/preferences_dialog.py:657 src/preferences_dialog.py:659
+msgid " is assigned"
+msgstr ""
+
+#: src/preferences_dialog.py:658
+msgid "This shortcut <Control> + <Alt> + "
+msgstr ""
+
+#: src/touchpadindicator.py:153 src/touchpadindicator.py:166
+#: src/touchpadindicator.py:516
+msgid "Disable Touchpad"
+msgstr "Desactiva el touchpad"
+
+#: src/touchpadindicator.py:184 src/touchpadindicator.py:197
+msgid "Enable Touchpad"
+msgstr "Activa el touchpad"
+
+#: src/touchpadindicator.py:214
+msgid "Touchpad Enabled"
+msgstr "Touchpad activat"
+
+#: src/touchpadindicator.py:219
+msgid "Touchpad Disabled"
+msgstr "Touchpad desactivat"
+
+#: src/touchpadindicator.py:434
+msgid "Project page"
+msgstr ""
+
+#: src/touchpadindicator.py:439
+msgid "Get help online..."
+msgstr "Ajuda a la xarxa..."
+
+#: src/touchpadindicator.py:444
+msgid "Translate this application..."
+msgstr "Tradueix aquesta aplicació..."
+
+#: src/touchpadindicator.py:449
+msgid "Report a bug..."
+msgstr "Informa d'un error..."
+
+#: src/touchpadindicator.py:455
+msgid "El atareao"
+msgstr ""
+
+#: src/touchpadindicator.py:460
+msgid "Follow me in Twitter"
+msgstr ""
+
+#: src/touchpadindicator.py:465
+msgid "Follow me in Google+"
+msgstr ""
+
+#: src/touchpadindicator.py:470
+msgid "Follow me in Facebook"
+msgstr ""
+
+#: src/touchpadindicator.py:503
+msgid "About"
+msgstr "Quant a"
+
+#: src/touchpadindicator.py:521
+msgid "Hide icon"
+msgstr "Amaga l'icona"
+
+#: src/touchpadindicator.py:532
+msgid "Help"
+msgstr "Ajuda"
+
+#: src/touchpadindicator.py:537
+msgid "Exit"
+msgstr "Sortir"
+
+#: src/touchpadindicator.py:552
+msgid "An indicator for the Touchpad"
+msgstr "Un indicador pel touchpad"
+
+#: src/touchpadindicator.py:685
+msgid "usage: %prog [options]"
+msgstr "ús: %prog [opcions]"
+
+#: src/touchpadindicator.py:691
+msgid "show this help and exit."
+msgstr "mostra aquesta ajuda i surt."
+
+#: src/touchpadindicator.py:696
+msgid "change the touchpad state. If indicator is not running launch it."
+msgstr "canvia l'estat del touchpad. Si l'indicador no s'ha obert, llança'l"
+
+#: src/touchpadindicator.py:702
+msgid ""
+"show the icon if indicator is hidden. Default action. If indicator is not "
+"running launch it."
+msgstr ""
+"mostra la icona si l'indicador està amagat. Acció per defecte. Si "
+"l'indicador no s'ha obert, llança'l"
+
+#: src/touchpadindicator.py:708
+msgid "list devices"
+msgstr ""
+
+#~ msgid "Enable touchpad on exit"
+#~ msgstr "Activa el touchpad al sortir"
+
+#~ msgid "Select icon theme"
+#~ msgstr "Seleccionar el tema de les icones"
+
+#~ msgid "Normal"
+#~ msgstr "Normal"
+
+#~ msgid "Light"
+#~ msgstr "Clar"
+
+#~ msgid "Dark"
+#~ msgstr "Fosc"
+
+#~ msgid "Application Web..."
+#~ msgstr "Aplicació web..."
+
+#~ msgid "Esc "
+#~ msgstr "Esc "
+
+#~ msgid "Caps "
+#~ msgstr "Majúscules "
+
+#~ msgid "Home "
+#~ msgstr "Inici "
+
+#~ msgid "PgUp "
+#~ msgstr "RePag "
+
+#~ msgid "PgDn "
+#~ msgstr "AvPag "
+
+#~ msgid "Super+"
+#~ msgstr "Super+"
+
+#~ msgid "Alt+"
+#~ msgstr "Alt+"
+
+#~ msgid "Ctrl+"
+#~ msgstr "Ctrl+"
+
+#~ msgid "Del "
+#~ msgstr "Supr "
+
+#~ msgid "Ins "
+#~ msgstr "Ins "
+
+#~ msgid "End "
+#~ msgstr "Fi "

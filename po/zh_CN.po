@@ -1,0 +1,348 @@
+# Chinese (Simplified) translation for touchpad-indicator
+# Copyright (c) 2011 Rosetta Contributors and Canonical Ltd 2011
+# This file is distributed under the same license as the touchpad-indicator package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2011.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: touchpad-indicator 2.0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-06-15 12:48+0200\n"
+"PO-Revision-Date: 2013-09-01 14:21+0000\n"
+"Last-Translator: Wang Dianjin <Unknown>\n"
+"Language-Team: Chinese (Simplified) <zh_CN@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Launchpad (build 17196)\n"
+"X-Launchpad-Export-Date: 2014-09-18 20:00+0000\n"
+
+#: src/preferences_dialog.py:112 src/touchpadindicator.py:526
+msgid "Preferences"
+msgstr "首选项"
+
+#: src/preferences_dialog.py:136
+msgid "Shortcut"
+msgstr "快捷键"
+
+#: src/preferences_dialog.py:148
+msgid "Shortcut enabled"
+msgstr "快捷键已启用"
+
+#: src/preferences_dialog.py:173
+msgid "Actions"
+msgstr "动作列表"
+
+#: src/preferences_dialog.py:185
+msgid "Disable touchpad when mouse plugged"
+msgstr "鼠标接入时禁用触摸板"
+
+#: src/preferences_dialog.py:191
+msgid "I declare that there are no mice plugged in"
+msgstr ""
+
+#: src/preferences_dialog.py:192
+msgid ""
+"If Touchpad Indicator is not re-enabling the touchpad when you unplug your "
+"mouse, it might help to unplug all mice and click on this"
+msgstr ""
+
+#: src/preferences_dialog.py:199
+#, fuzzy
+msgid "On Touchpad Indicator starts:"
+msgstr "启动时启用触摸板"
+
+#: src/preferences_dialog.py:205 src/preferences_dialog.py:222
+msgid "None"
+msgstr ""
+
+#: src/preferences_dialog.py:209 src/preferences_dialog.py:226
+#, fuzzy
+msgid "Enable touchpad"
+msgstr "启用触摸板"
+
+#: src/preferences_dialog.py:213 src/preferences_dialog.py:230
+#, fuzzy
+msgid "Disable touchpad"
+msgstr "禁用触摸板"
+
+#: src/preferences_dialog.py:216
+#, fuzzy
+msgid "On Touchpad Indicator ends:"
+msgstr "触摸板指示器"
+
+#: src/preferences_dialog.py:234
+msgid "Disable touchpad on typing"
+msgstr ""
+
+#: src/preferences_dialog.py:238
+msgid ""
+"Milliseconds to wait after the last key\n"
+"press before enabling the touchpad"
+msgstr ""
+
+#: src/preferences_dialog.py:249
+msgid "General options"
+msgstr "常规选项"
+
+#: src/preferences_dialog.py:261
+msgid "Autostart"
+msgstr "开机时自动运行"
+
+#: src/preferences_dialog.py:269
+msgid "Start hidden"
+msgstr "启动时自动隐藏"
+
+#: src/preferences_dialog.py:273
+msgid "Show notifications"
+msgstr "显示通知"
+
+#: src/preferences_dialog.py:279
+msgid "Touchpad configuration"
+msgstr ""
+
+#: src/preferences_dialog.py:291
+msgid "Natural scrolling?"
+msgstr ""
+
+#: src/preferences_dialog.py:305 src/preferences_dialog.py:479
+#: src/preferences_dialog.py:514
+#, fuzzy
+msgid "Touchpad speed?"
+msgstr "触摸板已禁用"
+
+#: src/preferences_dialog.py:313 src/preferences_dialog.py:489
+msgid "Two finger scolling?"
+msgstr ""
+
+#: src/preferences_dialog.py:321 src/preferences_dialog.py:500
+msgid "Edge scolling?"
+msgstr ""
+
+#: src/preferences_dialog.py:329
+msgid "Circular scolling?"
+msgstr ""
+
+#: src/preferences_dialog.py:340
+msgid "Simulation"
+msgstr ""
+
+#: src/preferences_dialog.py:344
+msgid "Right top corner"
+msgstr ""
+
+#: src/preferences_dialog.py:349 src/preferences_dialog.py:366
+#: src/preferences_dialog.py:383 src/preferences_dialog.py:400
+#: src/preferences_dialog.py:417 src/preferences_dialog.py:435
+#: src/preferences_dialog.py:453
+#, fuzzy
+msgid "Disable"
+msgstr "禁用触摸板"
+
+#: src/preferences_dialog.py:350 src/preferences_dialog.py:367
+#: src/preferences_dialog.py:384 src/preferences_dialog.py:401
+#: src/preferences_dialog.py:418 src/preferences_dialog.py:436
+#: src/preferences_dialog.py:454
+msgid "Left button"
+msgstr ""
+
+#: src/preferences_dialog.py:351 src/preferences_dialog.py:368
+#: src/preferences_dialog.py:385 src/preferences_dialog.py:402
+#: src/preferences_dialog.py:419 src/preferences_dialog.py:437
+#: src/preferences_dialog.py:455
+msgid "Middle button"
+msgstr ""
+
+#: src/preferences_dialog.py:352 src/preferences_dialog.py:369
+#: src/preferences_dialog.py:386 src/preferences_dialog.py:403
+#: src/preferences_dialog.py:420 src/preferences_dialog.py:438
+#: src/preferences_dialog.py:456
+msgid "Right button"
+msgstr ""
+
+#: src/preferences_dialog.py:361
+msgid "Right bottom corner"
+msgstr ""
+
+#: src/preferences_dialog.py:378
+msgid "Left top corner"
+msgstr ""
+
+#: src/preferences_dialog.py:395
+msgid "Left bottom corner"
+msgstr ""
+
+#: src/preferences_dialog.py:412
+msgid "One finger tap"
+msgstr ""
+
+#: src/preferences_dialog.py:430
+msgid "Two finger tap"
+msgstr ""
+
+#: src/preferences_dialog.py:448
+msgid "Three finger tap"
+msgstr ""
+
+#: src/preferences_dialog.py:466
+msgid "Driver: Synaptics"
+msgstr ""
+
+#: src/preferences_dialog.py:471
+msgid "Tapping?"
+msgstr ""
+
+#: src/preferences_dialog.py:510
+msgid "Driver: Libinput"
+msgstr ""
+
+#: src/preferences_dialog.py:523
+msgid "Driver: Evdev"
+msgstr ""
+
+#: src/preferences_dialog.py:528
+msgid "Theme"
+msgstr "主题"
+
+#: src/preferences_dialog.py:540
+msgid "Select theme"
+msgstr "选择主题"
+
+#: src/preferences_dialog.py:656
+#, fuzzy
+msgid "This shortcut <Control> + <Alt> +"
+msgstr "快捷键<control>+<alt>+ "
+
+#: src/preferences_dialog.py:657 src/preferences_dialog.py:659
+msgid " is assigned"
+msgstr " 已分配"
+
+#: src/preferences_dialog.py:658
+msgid "This shortcut <Control> + <Alt> + "
+msgstr "快捷键<control>+<alt>+ "
+
+#: src/touchpadindicator.py:153 src/touchpadindicator.py:166
+#: src/touchpadindicator.py:516
+msgid "Disable Touchpad"
+msgstr "禁用触摸板"
+
+#: src/touchpadindicator.py:184 src/touchpadindicator.py:197
+msgid "Enable Touchpad"
+msgstr "启用触摸板"
+
+#: src/touchpadindicator.py:214
+msgid "Touchpad Enabled"
+msgstr "触摸板已启用"
+
+#: src/touchpadindicator.py:219
+msgid "Touchpad Disabled"
+msgstr "触摸板已禁用"
+
+#: src/touchpadindicator.py:434
+#, fuzzy
+msgid "Project page"
+msgstr "主页"
+
+#: src/touchpadindicator.py:439
+msgid "Get help online..."
+msgstr "获得在线帮助..."
+
+#: src/touchpadindicator.py:444
+msgid "Translate this application..."
+msgstr "翻译此程序..."
+
+#: src/touchpadindicator.py:449
+msgid "Report a bug..."
+msgstr "报告错误..."
+
+#: src/touchpadindicator.py:455
+msgid "El atareao"
+msgstr ""
+
+#: src/touchpadindicator.py:460
+#, fuzzy
+msgid "Follow me in Twitter"
+msgstr "在Twitter关注我们"
+
+#: src/touchpadindicator.py:465
+#, fuzzy
+msgid "Follow me in Google+"
+msgstr "在Google+关注我们"
+
+#: src/touchpadindicator.py:470
+#, fuzzy
+msgid "Follow me in Facebook"
+msgstr "在Facebook关注我们"
+
+#: src/touchpadindicator.py:503
+msgid "About"
+msgstr "关于"
+
+#: src/touchpadindicator.py:521
+msgid "Hide icon"
+msgstr "隐藏图标"
+
+#: src/touchpadindicator.py:532
+msgid "Help"
+msgstr "帮助"
+
+#: src/touchpadindicator.py:537
+msgid "Exit"
+msgstr "退出"
+
+#: src/touchpadindicator.py:552
+msgid "An indicator for the Touchpad"
+msgstr "触摸板指示器"
+
+#: src/touchpadindicator.py:685
+msgid "usage: %prog [options]"
+msgstr "用法: %prog [options]"
+
+#: src/touchpadindicator.py:691
+msgid "show this help and exit."
+msgstr "显示帮助并退出"
+
+#: src/touchpadindicator.py:696
+msgid "change the touchpad state. If indicator is not running launch it."
+msgstr "改变触摸板状态，如果程序未运行则启动程序。"
+
+#: src/touchpadindicator.py:702
+msgid ""
+"show the icon if indicator is hidden. Default action. If indicator is not "
+"running launch it."
+msgstr "当程序处于隐藏状态时显示此图标。默认选项。若程序未运行则启动程序。"
+
+#: src/touchpadindicator.py:708
+msgid "list devices"
+msgstr "列出设备"
+
+#~ msgid "Homepage..."
+#~ msgstr "项目主页"
+
+#~ msgid "Enable touchpad on exit"
+#~ msgstr "退出时启用触摸板"
+
+#~ msgid "Disable touchpad on exit"
+#~ msgstr "退出时禁用触碰板"
+
+#~ msgid "Disable touchpad when Touchpad-Indicator starts"
+#~ msgstr "Touchpad-Indicator运行时禁用触碰板"
+
+#~ msgid "Light"
+#~ msgstr "浅色"
+
+#~ msgid "Dark"
+#~ msgstr "深色"
+
+#~ msgid "Esc "
+#~ msgstr "Esc "
+
+#~ msgid "Select icon theme"
+#~ msgstr "托盘图标主题"
+
+#~ msgid "Normal"
+#~ msgstr "普通"
+
+#~ msgid "Application Web..."
+#~ msgstr "程序网站..."

@@ -1,3 +1,9 @@
+touchpad-indicator (2.2.1-1ubuntu0~ppa3) bionic; urgency=medium
+
+  * Adjust version to have a non-native package
+
+ -- Dominik Stadler (Ubuntu key) <dominik.stadler@gmx.at>  Sat, 04 Jan 2020 13:03:44 +0100
+
 touchpad-indicator (2.2.1-0extras19.04.0ubuntu0~ppa1) bionic; urgency=medium
 
   * Try to adjust postrm-script

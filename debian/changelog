@@ -1,4 +1,4 @@
-touchpad-indicator (2.2.1-0extras19.04.0ubuntu0~ppa1) UNRELEASED; urgency=medium
+touchpad-indicator (2.2.1-0extras19.04.0ubuntu0~ppa1) bionic; urgency=medium
 
   * Try to adjust postrm-script
 

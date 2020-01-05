@@ -1,3 +1,9 @@
+touchpad-indicator (2.2.1-1ubuntu0~ppa5) bionic; urgency=medium
+
+  * No-change test-upload.
+
+ -- Dominik Stadler (Ubuntu key) <dominik.stadler@gmx.at>  Sun, 05 Jan 2020 09:45:53 +0100
+
 touchpad-indicator (2.2.1-1ubuntu0~ppa4) bionic; urgency=medium
 
   * Switch to format 3.0 (quilt) to be able to build the package with

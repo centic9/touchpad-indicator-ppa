@@ -1,3 +1,10 @@
+touchpad-indicator (2.2.1-1ubuntu0~ppa4) bionic; urgency=medium
+
+  * Switch to format 3.0 (quilt) to be able to build the package with
+    pbuilder/cowbuilder
+
+ -- Dominik Stadler (Ubuntu key) <dominik.stadler@gmx.at>  Sun, 05 Jan 2020 09:35:26 +0100
+
 touchpad-indicator (2.2.1-1ubuntu0~ppa3) bionic; urgency=medium
 
   * Adjust version to have a non-native package

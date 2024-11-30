@@ -1,1 +1,2 @@
 debian/files
+src/__pycache__/*.pyc

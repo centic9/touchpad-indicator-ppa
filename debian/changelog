@@ -1,3 +1,9 @@
+touchpad-indicator (2.2.3-0ubuntu20.04.1~ppa1) noble; urgency=medium
+
+  * Build for Noble
+
+ -- Dominik Stadler (Ubuntu key) <dominik.stadler@gmx.at>  Sat, 30 Nov 2024 09:29:45 +0100
+
 touchpad-indicator (2.2.3-ubuntu20.04.0) focal; urgency=medium
 
   * fix minimal error

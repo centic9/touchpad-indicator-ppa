@@ -4,7 +4,7 @@ Priority: extra
 Maintainer: Lorenzo Carbonell Cerezo <lorenzo.carbonell.cerezo@gmail.com>
 Build-Depends: debhelper (>= 9)
 Standards-Version: 3.9.4
-Homepage: http://www.atareao.es
+Homepage: https://atareao.es/aplicacion/touchpad-indicator-para-ubuntu/
 
 Package: touchpad-indicator
 Architecture: all
